@@ -1,0 +1,27 @@
+scripts/tcl/oceanbase/tproch/compare_tpch.py
+  s_8d0fabe64687c2::t_4bae660ef113fb 1-187
+scripts/tcl/oceanbase/tproch/compare_run.tcl
+  s_8d0fabe64687c2::t_4bae660ef113fb 1-57
+scripts/tcl/oceanbase/tproch/COMPARE.md
+  s_8d0fabe64687c2::t_121ce3f7150c76 1-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "efe5f5491944ec3604c8065343b56b47a07c59bf",
+  "prompts": {},
+  "sessions": {
+    "s_8d0fabe64687c2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13374-da8f-7480-b690-b6b9672562d1",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dannyhiggins <30461935+dannyhiggins@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_121ce3f7150c76": 13,
+    "t_4bae660ef113fb": 13
+  }
+}
